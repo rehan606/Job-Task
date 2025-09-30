@@ -1,16 +1,24 @@
-# React + Vite
+# Job Task
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This task have a three Responsive sections. section name are FAQ , Call To Action and Footer.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## FAQ Section Preview
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<a ><img src="https://i.ibb.co.com/sJ1VWRRW/Screenshot-1.png" alt="Screenshot-1" width="100%"></a>
 
-## Expanding the ESLint configuration
+## Call To Action Section preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<a ><img src="https://i.ibb.co.com/ccZKSKYz/Screenshot-2.png" alt="Screenshot-2" width="100%"></a>
+
+## Footer Section preview
+
+<a ><img src="https://i.ibb.co.com/23f8YPvc/Screenshot-3.png" alt="Screenshot-3" width="100%"></a>
+
+
+## Full Page 
+<a ><img src="https://i.ibb.co.com/n8NjNPjP/screenshot-4.png" alt="screenshot-4" width="100%"></a>
+
+
+
